@@ -1,0 +1,21 @@
+[project]
+name = "telegram-bot-python"
+version = "0.1.0"
+description = "A Telegram bot on webhooks with aiogram and Postgres"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.34,<4",
+    "asyncpg>=0.32,<0.33",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2", "pytest-asyncio>=1.5"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
